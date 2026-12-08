@@ -112,8 +112,8 @@
       opt_demo: "Live Flight Demonstration (Vietnam)",
       opt_payload: "Custom Sensor / LiDAR Integration",
       btn_submit: "Send Inquiry to VFFC",
-      form_success:
-        "Thank you. Your inquiry has been prepared — our team at info@vffc.vn / (+84) 938 946 229 will follow up shortly. You can also send directly via your email client if opened.",
+      form_success: "Thank you. Your inquiry was sent successfully. Our team will follow up within 1 business day.",
+      form_error: "We couldn't send your inquiry. Please try again or email info@vffc.vn.",
     },
     vi: {
       util_brand: "VFFC — Công ty TNHH Tư vấn Tài chính & Xây dựng Việt Pháp",
@@ -223,8 +223,8 @@
       opt_demo: "Đăng ký Bay Trình diễn Thực tế",
       opt_payload: "Tích hợp Cảm biến / LiDAR Chuyên dụng",
       btn_submit: "Gửi Yêu cầu Tới VFFC",
-      form_success:
-        "Cảm ơn quý vị. Yêu cầu đã được ghi nhận — đội ngũ VFFC tại info@vffc.vn / (+84) 938 946 229 sẽ phản hồi trong thời gian sớm nhất.",
+      form_success: "Cảm ơn quý vị. Yêu cầu đã được gửi thành công. Đội ngũ VFFC sẽ phản hồi trong vòng 1 ngày làm việc.",
+      form_error: "Không thể gửi yêu cầu. Vui lòng thử lại hoặc gửi email tới info@vffc.vn.",
     },
   };
 
@@ -331,7 +331,7 @@
       id: "video-flight",
       type: "video",
       category: "video",
-      src: "assets/videos/hera-flight-short.mp4",
+      src: "assets/videos/HERA_Booth%20Video.mp4",
       poster: "assets/images/hera/hera-hero-drone.webp",
     },
     {
@@ -595,7 +595,7 @@
     if (!heroVideo) return;
     const src =
       clipNum === 1
-        ? "assets/videos/hera-flight-short.mp4"
+        ? "assets/videos/HERA_Booth%20Video.mp4"
         : "assets/videos/hera-takeoff-10s.mp4";
     const poster =
       clipNum === 1
@@ -990,32 +990,46 @@
     const form = $("#inquiryForm");
     const statusBox = $("#formStatus");
     if (form) {
-      form.addEventListener("submit", (e) => {
+      form.addEventListener("submit", async (e) => {
         e.preventDefault();
         const data = new FormData(form);
         const name = (data.get("name") || "").toString().trim();
         const org = (data.get("organization") || "").toString().trim();
-        const email = (data.get("email") || "").toString().trim();
-        const phone = (data.get("phone") || "").toString().trim();
         const interest = (data.get("interest") || "").toString().trim();
-        const notes = (data.get("notes") || "").toString().trim();
 
         const baysSummary = Object.entries(bayState)
           .map(([b, pid]) => `${b}: ${pid ? getPayloadById(pid)?.name : "Empty"}`)
           .join(", ");
+        data.set("_subject", `[drone.vffc.vn] ${interest} — ${org || name}`);
+        data.set("configured_loadout", baysSummary);
 
-        const subject = encodeURIComponent(
-          `[drone.vffc.vn] ${interest} — ${org || name}`
-        );
-        const body = encodeURIComponent(
-          `Name: ${name}\nOrganization: ${org}\nEmail: ${email}\nPhone/Zalo: ${phone}\nInterest: ${interest}\nConfigured 4-Bay Loadout: ${baysSummary}\n\nNotes:\n${notes}`
-        );
+        const submitButton = $('button[type="submit"]', form);
+        if (submitButton) submitButton.disabled = true;
+        if (statusBox) statusBox.classList.remove("is-visible");
 
-        if (statusBox) {
-          statusBox.textContent = I18N[currentLang].form_success;
-          statusBox.classList.add("is-visible");
+        try {
+          const response = await fetch(form.action, {
+            method: form.method,
+            body: data,
+            headers: { Accept: "application/json" },
+          });
+          if (!response.ok) {
+            throw new Error(`Formspree returned HTTP ${response.status}`);
+          }
+          if (statusBox) {
+            statusBox.textContent = I18N[currentLang].form_success;
+            statusBox.classList.add("is-visible");
+          }
+          form.reset();
+        } catch (error) {
+          console.error("Formspree submission failed.", error);
+          if (statusBox) {
+            statusBox.textContent = I18N[currentLang].form_error;
+            statusBox.classList.add("is-visible");
+          }
+        } finally {
+          if (submitButton) submitButton.disabled = false;
         }
-        window.location.href = `mailto:info@vffc.vn?subject=${subject}&body=${body}`;
       });
     }
   });
