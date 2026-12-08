@@ -1,0 +1,540 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>VFFC Aerial Survey &amp; RTRobotics HERA — Road Condition Survey to NovaTDN 3D BIM</title>
+  <meta name="description" content="Authorized reseller of RTRobotics HERA multicopter in Vietnam. Multi-payload aerial road condition survey connecting directly to Harmony ADT NovaTDN (Nova Road) 3D BIM design on Autodesk Civil 3D.">
+  <link rel="icon" type="image/png" href="assets/images/vffc/logo-mark.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="utility-bar">
+      <div class="container-site utility-bar__inner">
+        <span data-i18n="util_brand">VFFC — Vietnam France Financial &amp; Construction Consulting</span>
+        <div class="utility-bar__links">
+          <a href="https://www.vffc.vn/" target="_blank" rel="noopener" data-i18n="util_main_site">Main Site (vffc.vn)</a>
+          <a href="tel:+84938946229">(+84) 938 946 229</a>
+          <a href="mailto:info@vffc.vn">info@vffc.vn</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="container-site header-main">
+      <a href="#top" class="brand-lockup">
+        <img src="assets/images/vffc/logo-vffc.png" alt="VFFC Logo" class="brand-lockup__logo">
+        <span class="brand-lockup__text">
+          <span class="brand-lockup__title">VFFC · DRONE</span>
+          <span class="brand-lockup__sub">RTR HERA &amp; BIM SURVEY</span>
+        </span>
+      </a>
+
+      <nav class="nav-desktop" aria-label="Primary Navigation">
+        <a href="#solution" data-i18n="nav_solution">Road Survey → NovaTDN</a>
+        <a href="#configurator" data-i18n="nav_payloads">4-Bay Configurator</a>
+        <a href="#gallery" data-i18n="nav_gallery">Videos &amp; Photos</a>
+        <a href="#specs" data-i18n="nav_specs">Specifications</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language Switcher">
+          <button type="button" class="lang-btn is-active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="vi">VI</button>
+        </div>
+        <a href="#contact" class="btn btn-gold header-cta" data-i18n="cta_header">Request Demo</a>
+        <button type="button" id="mobileMenuBtn" class="mobile-menu-btn" aria-label="Open Navigation Menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8">
+            <line x1="3" y1="6" x2="21" y2="6"></line>
+            <line x1="3" y1="12" x2="21" y2="12"></line>
+            <line x1="3" y1="18" x2="21" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="mobileDrawer" class="mobile-drawer">
+      <nav class="mobile-drawer__links" aria-label="Mobile Navigation">
+        <a href="#solution" data-i18n="nav_solution">Road Survey → NovaTDN</a>
+        <a href="#configurator" data-i18n="nav_payloads">4-Bay Configurator</a>
+        <a href="#gallery" data-i18n="nav_gallery">Videos &amp; Photos</a>
+        <a href="#specs" data-i18n="nav_specs">Specifications</a>
+        <a href="#contact" data-i18n="nav_contact">Contact</a>
+        <a href="https://www.vffc.vn/" target="_blank" rel="noopener" data-i18n="util_main_site">Main Site (vffc.vn)</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- 1. Hero Section with Autoplay Video -->
+    <section class="hero-section">
+      <div class="container-site hero-grid">
+        <div>
+          <span class="eyebrow eyebrow--gold" data-i18n="hero_eyebrow">AUTHORIZED RTR HERA RESELLER · VFFC INFRASTRUCTURE SURVEY</span>
+          <div class="hero-badges">
+            <span class="badge-dark badge-dark--gold">1-4-30 PLATFORM</span>
+            <span class="badge-dark">NDAA §889 COMPLIANT</span>
+            <span class="badge-dark">RTK / PPK READY</span>
+            <span class="badge-dark">NOVATDN / CIVIL 3D BIM</span>
+          </div>
+          <h1 class="h1" data-i18n="hero_title">Multi-Payload Aerial Survey Directly Into NovaTDN 3D BIM.</h1>
+          <p class="hero-lead" data-i18n="hero_lead">
+            VFFC supplies the RTRobotics HERA multicopter and end-to-end road condition survey services in Vietnam—capturing synchronized LiDAR, 150MP photogrammetry, and EO/IR inspection data ready for Autodesk Civil 3D, Nova KS, and NovaTDN / Nova Road.
+          </p>
+          <div class="hero-ctas">
+            <a href="#contact" class="btn btn-gold" data-i18n="hero_cta_primary">Schedule Road Survey Demo</a>
+            <a href="#gallery" class="btn btn-outline-light" data-i18n="hero_cta_secondary">Watch Videos &amp; Gallery</a>
+          </div>
+        </div>
+
+        <div class="hero-video-panel">
+          <div class="hero-video-topbar">
+            <span><span class="live-dot"></span><span data-i18n="hero_hud_title">HERA FLIGHT STREAM · AUTOPLAY PREVIEW</span></span>
+            <span data-i18n="hero_hud_status">LINK ACTIVE · 4 BAYS</span>
+          </div>
+          <div class="hero-video-wrapper">
+            <video id="heroVideo" autoplay muted loop playsinline poster="assets/images/hera/hera-hero-drone.webp">
+              <source src="assets/videos/hera-flight-short.mp4" type="video/mp4">
+            </video>
+            <div class="hero-video-overlay">
+              <span id="heroClipCaption" class="hero-video-caption">HERA in Action — Multi-Payload Flight</span>
+              <div class="hero-video-controls">
+                <button type="button" id="heroMuteBtn" class="video-ctrl-btn">Unmute</button>
+                <button type="button" id="heroPlayBtn" class="video-ctrl-btn">Pause</button>
+              </div>
+            </div>
+          </div>
+          <div class="hero-video-footer">
+            <span>Source: RTRobotics Official Footage</span>
+            <div class="hero-clip-switcher">
+              <button type="button" class="video-ctrl-btn is-active" data-hero-clip="1" data-i18n="btn_clip1">Clip 01: Flight</button>
+              <button type="button" class="video-ctrl-btn" data-hero-clip="2" data-i18n="btn_clip2">Clip 02: Takeoff</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- A1 - A4 Architectural Metric Tiles -->
+      <div class="container-site">
+        <div class="hero-metrics">
+          <div class="metric-tile">
+            <div class="metric-tile__code"><span>A1</span><span>ENDURANCE</span></div>
+            <div class="metric-tile__val">56 min</div>
+            <div class="metric-tile__label" data-i18n="m1_label">Max Flight Time (No Payload)</div>
+          </div>
+          <div class="metric-tile">
+            <div class="metric-tile__code"><span>A2</span><span>LIFT</span></div>
+            <div class="metric-tile__val">30 lbs</div>
+            <div class="metric-tile__label" data-i18n="m2_label">Max Payload Capacity (13.6 kg)</div>
+          </div>
+          <div class="metric-tile">
+            <div class="metric-tile__code"><span>A3</span><span>MODULARITY</span></div>
+            <div class="metric-tile__val">4× Bays</div>
+            <div class="metric-tile__label" data-i18n="m3_label">Simultaneous Gimbaled Bays</div>
+          </div>
+          <div class="metric-tile">
+            <div class="metric-tile__code"><span>A4</span><span>COMPUTE</span></div>
+            <div class="metric-tile__val">105 TOPS</div>
+            <div class="metric-tile__label" data-i18n="m4_label">Edge AI Compute · NDAA §889</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. First Solution: Road Condition Survey -> NovaTDN 3D BIM -->
+    <section id="solution" class="section-pad bg-paper">
+      <div class="container-site">
+        <div class="section-head section-head--split">
+          <div>
+            <span class="eyebrow" data-i18n="sol_eyebrow">FIRST SOLUTION · EXISTING ROAD CONDITION TO 3D BIM</span>
+            <h2 class="h2" data-i18n="sol_title">From HERA Corridor Capture to NovaTDN (Nova Road) Design.</h2>
+          </div>
+          <p class="section-head__desc" data-i18n="sol_desc">
+            Built for highway rehabilitation, provincial road upgrades, and greenfield alignment corridors across Vietnam. One HERA sortie captures survey-grade terrain and existing-condition assets for Harmony ADT's Civil 3D BIM suite.
+          </p>
+        </div>
+
+        <div class="pipeline-grid">
+          <article class="pipeline-step">
+            <div>
+              <div class="pipeline-step__num">01</div>
+              <h3 class="pipeline-step__title" data-i18n="step1_title">Synchronized Corridor Capture</h3>
+              <p class="pipeline-step__text" data-i18n="step1_text">
+                Deploy HERA from a single backpack in under 60 seconds. Fly RIEGL miniVUX LiDAR (100,000 pts/sec) alongside Phase One P3 150MP or Sony ILX-LR1 61MP and VianSight thermal/zoom in one sortie with RTK/PPK positioning.
+              </p>
+            </div>
+            <div class="pipeline-step__tag" data-i18n="step1_tag">Output: Georeferenced Raw + RTK/PPK</div>
+          </article>
+
+          <article class="pipeline-step">
+            <div>
+              <div class="pipeline-step__num">02</div>
+              <h3 class="pipeline-step__title" data-i18n="step2_title">Point Cloud, Ortho &amp; TIN Terrain</h3>
+              <p class="pipeline-step__text" data-i18n="step2_text">
+                Process corridor point clouds, high-res orthomosaics, and terrain breaklines into Autodesk Civil 3D (2017–2024+) and Nova KS triangulated digital terrain models (TIN/DTM) with natural profiles and cross-sections.
+              </p>
+            </div>
+            <div class="pipeline-step__tag" data-i18n="step2_tag">Output: Civil 3D Surface / Nova KS TIN</div>
+          </article>
+
+          <article class="pipeline-step">
+            <div>
+              <div class="pipeline-step__num">03</div>
+              <h3 class="pipeline-step__title" data-i18n="step3_title">3D Road BIM in NovaTDN / Nova Road</h3>
+              <p class="pipeline-step__text" data-i18n="step3_text">
+                Design vertical red-line alignments, synchronized plan/profile/cross-sections, intersections, and soft-ground treatment inside NovaTDN / Nova Road, with automated cut/fill quantities and TCVN drawing export.
+              </p>
+            </div>
+            <div class="pipeline-step__tag" data-i18n="step3_tag">Output: TCVN Drawings &amp; Earthwork BOQ</div>
+          </article>
+
+          <article class="pipeline-step">
+            <div>
+              <div class="pipeline-step__num">04</div>
+              <h3 class="pipeline-step__title" data-i18n="step4_title">Traffic, Drainage &amp; ISO 19650 CDE</h3>
+              <p class="pipeline-step__text" data-i18n="step4_text">
+                Extend into Nova SN (grading), Nova TN (drainage clash check), and Nova GT (QCVN 41/2019 signage BIM), then publish DWG, IFC, GIS, and Excel deliverables to Nova CDE for project-wide collaboration.
+              </p>
+            </div>
+            <div class="pipeline-step__tag" data-i18n="step4_tag">Output: IFC / DWG / GIS in Nova CDE</div>
+          </article>
+        </div>
+
+        <!-- Harmony ADT NovaTDN / Nova BIM Spotlight -->
+        <div class="nova-spotlight">
+          <div class="nova-spotlight__body">
+            <span class="eyebrow eyebrow--gold" data-i18n="nova_eyebrow">HARMONY ADT ECOSYSTEM INTEGRATION</span>
+            <h3 class="h2 h2--light" style="font-size: 1.75rem;" data-i18n="nova_title">Direct Compatibility With Harmony ADT's Nova BIM Suite</h3>
+            <p class="text-mist" style="margin-top: 0.75rem;" data-i18n="nova_desc">
+              NovaTDN (evolved into Nova Road / NovaPro on Autodesk Civil 3D 2017–2024+) connects seamlessly with Nova KS survey modeling and Nova CDE common data environment.
+            </p>
+
+            <div class="nova-modules">
+              <div class="nova-module-card">
+                <div class="nova-module-card__name">NovaTDN / Nova Road</div>
+                <p class="nova-module-card__desc" data-i18n="mod_road_desc">TCVN-compliant 3D road BIM on Civil 3D: synchronized plan/profile/XS, intersections, soft-ground treatment &amp; earthwork BOQ.</p>
+              </div>
+              <div class="nova-module-card">
+                <div class="nova-module-card__name">Nova KS (Surveying)</div>
+                <p class="nova-module-card__desc" data-i18n="mod_ks_desc">Large-scale topographic mapping &amp; triangulated DTM (TIN) with breaklines, contours &amp; natural profiles feeding Nova Road.</p>
+              </div>
+              <div class="nova-module-card">
+                <div class="nova-module-card__name">Nova SN · Nova TN · Nova GT</div>
+                <p class="nova-module-card__desc" data-i18n="mod_suite_desc">Connected grading cut/fill (Excel), drainage clash detection, and QCVN 41/2019 signage BIM export.</p>
+              </div>
+              <div class="nova-module-card">
+                <div class="nova-module-card__name">Nova CDE (ISO 19650)</div>
+                <p class="nova-module-card__desc" data-i18n="mod_cde_desc">Vietnam cloud or on-prem CDE supporting IFC, Revit, SketchUp, DWG &amp; GIS geospatial review.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="nova-spotlight__media">
+            <div class="nova-media-tabs">
+              <button type="button" class="nova-media-tab is-active" data-nova-tab="video" data-i18n="nova_tab_video">Nova Road BIM Video</button>
+              <button type="button" class="nova-media-tab" data-nova-tab="road" data-i18n="nova_tab_road">Nova Road / NovaTDN</button>
+              <button type="button" class="nova-media-tab" data-nova-tab="ks" data-i18n="nova_tab_ks">Nova KS Survey</button>
+              <button type="button" class="nova-media-tab" data-nova-tab="cde" data-i18n="nova_tab_cde">Nova CDE (ISO 19650)</button>
+            </div>
+            <div id="novaMediaStage" class="nova-media-stage"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Interactive 4-Bay Payload Configurator -->
+    <section id="configurator" class="section-pad bg-white" style="border-top: 1px solid var(--sand); border-bottom: 1px solid var(--sand);">
+      <div class="container-site">
+        <div class="section-head section-head--split">
+          <div>
+            <span class="eyebrow" data-i18n="cfg_eyebrow">INTERACTIVE 1-4-30 PAYLOAD PLANNER</span>
+            <h2 class="h2" data-i18n="cfg_title">Configure 4 Simultaneous Bays for Your Mission.</h2>
+          </div>
+          <p class="section-head__desc" data-i18n="cfg_desc">
+            Select a preset road survey kit or click any bay (FL, FR, BL, BR) and assign from 11 field-proven payloads up to 30 lbs (13.6 kg) total capacity.
+          </p>
+        </div>
+
+        <div class="preset-bar">
+          <button type="button" class="preset-btn is-active" data-preset="road" data-i18n="preset_road">Road Survey + LiDAR Kit</button>
+          <button type="button" class="preset-btn" data-preset="bridge" data-i18n="preset_bridge">Bridge &amp; Asset Inspection</button>
+          <button type="button" class="preset-btn" data-preset="mapping" data-i18n="preset_mapping">High-Speed Corridor Mapping</button>
+          <button type="button" class="preset-btn" data-preset="clear" data-i18n="preset_clear">Clear All Bays</button>
+        </div>
+
+        <div class="configurator-grid">
+          <div class="drone-schematic-card">
+            <!-- Architectural Top-Down 4-Bay SVG Schematic -->
+            <svg viewBox="0 0 420 260" width="100%" role="img" aria-label="HERA top view with 4 payload bays">
+              <rect x="0" y="0" width="420" height="260" fill="#13304F"></rect>
+              <line x1="210" y1="16" x2="210" y2="244" stroke="#2A4A6E" stroke-dasharray="4 4"></line>
+              <line x1="16" y1="130" x2="404" y2="130" stroke="#2A4A6E" stroke-dasharray="4 4"></line>
+              <!-- Arms -->
+              <line x1="210" y1="130" x2="72" y2="52" stroke="#C9D3DE" stroke-width="4"></line>
+              <line x1="210" y1="130" x2="348" y2="52" stroke="#C9D3DE" stroke-width="4"></line>
+              <line x1="210" y1="130" x2="72" y2="208" stroke="#C9D3DE" stroke-width="4"></line>
+              <line x1="210" y1="130" x2="348" y2="208" stroke="#C9D3DE" stroke-width="4"></line>
+              <!-- Rotors -->
+              <circle cx="72" cy="52" r="34" fill="none" stroke="#E0B054" stroke-width="1.5" stroke-dasharray="6 3"></circle>
+              <circle cx="348" cy="52" r="34" fill="none" stroke="#E0B054" stroke-width="1.5" stroke-dasharray="6 3"></circle>
+              <circle cx="72" cy="208" r="34" fill="none" stroke="#E0B054" stroke-width="1.5" stroke-dasharray="6 3"></circle>
+              <circle cx="348" cy="208" r="34" fill="none" stroke="#E0B054" stroke-width="1.5" stroke-dasharray="6 3"></circle>
+              <!-- Airframe Center -->
+              <rect x="148" y="88" width="124" height="84" fill="#0E243C" stroke="#E0B054" stroke-width="1.5"></rect>
+              <text x="210" y="126" text-anchor="middle" fill="#F7F5F0" font-family="Archivo, sans-serif" font-size="13" font-weight="800">HERA 1-4-30</text>
+              <text x="210" y="144" text-anchor="middle" fill="#E0B054" font-family="Inter, sans-serif" font-size="10" font-weight="600">4× 360° BAYS</text>
+              <!-- Bay Nodes -->
+              <rect id="svgRectFL" x="122" y="42" width="76" height="24" fill="#E0B054" stroke="#F7F5F0"></rect>
+              <text id="svgBayFL" x="160" y="58" text-anchor="middle" fill="#13304F" font-family="Inter, sans-serif" font-size="10" font-weight="700">RIEGL</text>
+
+              <rect id="svgRectFR" x="222" y="42" width="76" height="24" fill="#E0B054" stroke="#F7F5F0"></rect>
+              <text id="svgBayFR" x="260" y="58" text-anchor="middle" fill="#13304F" font-family="Inter, sans-serif" font-size="10" font-weight="700">PHASE</text>
+
+              <rect id="svgRectBL" x="122" y="194" width="76" height="24" fill="#E0B054" stroke="#F7F5F0"></rect>
+              <text id="svgBayBL" x="160" y="210" text-anchor="middle" fill="#13304F" font-family="Inter, sans-serif" font-size="10" font-weight="700">VIANSIGHT</text>
+
+              <rect id="svgRectBR" x="222" y="194" width="76" height="24" fill="#E0B054" stroke="#F7F5F0"></rect>
+              <text id="svgBayBR" x="260" y="210" text-anchor="middle" fill="#13304F" font-family="Inter, sans-serif" font-size="10" font-weight="700">SONY</text>
+            </svg>
+
+            <div class="bay-grid">
+              <button type="button" class="bay-slot is-selected" data-bay="FL">
+                <div class="bay-slot__label">BAY 01 · FRONT LEFT (FL)</div>
+                <div class="bay-slot__payload">RIEGL miniVUX</div>
+                <div class="bay-slot__weight">3.7 lbs (1.7 kg)</div>
+              </button>
+              <button type="button" class="bay-slot" data-bay="FR">
+                <div class="bay-slot__label">BAY 02 · FRONT RIGHT (FR)</div>
+                <div class="bay-slot__payload">Phase One P3 150MP</div>
+                <div class="bay-slot__weight">5.7 lbs (2.6 kg)</div>
+              </button>
+              <button type="button" class="bay-slot" data-bay="BL">
+                <div class="bay-slot__label">BAY 03 · BACK LEFT (BL)</div>
+                <div class="bay-slot__payload">VianSight Dual EO/IR</div>
+                <div class="bay-slot__weight">1.8 lbs (0.8 kg)</div>
+              </button>
+              <button type="button" class="bay-slot" data-bay="BR">
+                <div class="bay-slot__label">BAY 04 · BACK RIGHT (BR)</div>
+                <div class="bay-slot__payload">Sony ILX-LR1</div>
+                <div class="bay-slot__weight">1.5 lbs (0.7 kg)</div>
+              </button>
+            </div>
+
+            <div class="capacity-meter">
+              <div class="capacity-meter__row">
+                <span data-i18n="cfg_capacity_label">Payload Loadout</span>
+                <span id="capacityValue">12.7 / 30.0 lbs (5.8 kg) · 4/4 Bays</span>
+              </div>
+              <div class="capacity-bar">
+                <div id="capacityFill" class="capacity-bar__fill" style="width: 42%;"></div>
+              </div>
+              <div class="capacity-meter__row" style="margin-top: 0.75rem; margin-bottom: 0;">
+                <span data-i18n="cfg_endurance_label">Est. Endurance</span>
+                <span id="enduranceValue">~44 min</span>
+              </div>
+            </div>
+          </div>
+
+          <div id="payloadCatalog" class="payload-catalog"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. Rich Media Gallery (Videos + Photos) -->
+    <section id="gallery" class="section-pad bg-paper">
+      <div class="container-site">
+        <div class="section-head section-head--split">
+          <div>
+            <span class="eyebrow" data-i18n="gal_eyebrow">FIELD VIDEOS &amp; HARDWARE GALLERY</span>
+            <h2 class="h2" data-i18n="gal_title">Inspect HERA in Flight, Folded &amp; in Action.</h2>
+          </div>
+          <p class="section-head__desc" data-i18n="gal_desc">
+            Browse official RTRobotics flight clips, Harmony Nova Road BIM footage, and 17 field &amp; hardware photographs. Click any card to view full-screen.
+          </p>
+        </div>
+
+        <div class="gallery-filters">
+          <button type="button" class="filter-btn is-active" data-filter="all" data-i18n="filter_all">All Media (20)</button>
+          <button type="button" class="filter-btn" data-filter="video" data-i18n="filter_video">Videos (3)</button>
+          <button type="button" class="filter-btn" data-filter="flight" data-i18n="filter_flight">Flight &amp; Field Ops</button>
+          <button type="button" class="filter-btn" data-filter="infra" data-i18n="filter_infra">Infrastructure &amp; Survey</button>
+          <button type="button" class="filter-btn" data-filter="hardware" data-i18n="filter_hardware">Hardware &amp; Outputs</button>
+        </div>
+
+        <div id="videoShowcaseGrid" class="video-showcase-grid"></div>
+        <div id="photoGalleryGrid" class="photo-gallery-grid"></div>
+      </div>
+    </section>
+
+    <!-- 5. Verified Technical Specifications -->
+    <section id="specs" class="section-pad bg-white" style="border-top: 1px solid var(--sand);">
+      <div class="container-site">
+        <div class="section-head section-head--split">
+          <div>
+            <span class="eyebrow" data-i18n="spec_eyebrow">VERIFIED PLATFORM SPECIFICATIONS</span>
+            <h2 class="h2" data-i18n="spec_title">Engineering Rigor From Airframe to I/O Interface.</h2>
+          </div>
+          <p class="section-head__desc" data-i18n="spec_desc">
+            Complete HERA specifications sourced directly from RTRobotics engineering documentation, built for all-weather commercial and government deployments.
+          </p>
+        </div>
+
+        <div class="spec-tabs" role="tablist">
+          <button type="button" class="spec-tab-btn is-active" data-spec-tab="physical" data-i18n="tab_physical">Physical</button>
+          <button type="button" class="spec-tab-btn" data-spec-tab="flight" data-i18n="tab_flight">Flight Performance</button>
+          <button type="button" class="spec-tab-btn" data-spec-tab="payload" data-i18n="tab_payload">Payload &amp; AI</button>
+          <button type="button" class="spec-tab-btn" data-spec-tab="safety" data-i18n="tab_safety">Safety &amp; I/O</button>
+        </div>
+
+        <div id="specTableGrid" class="spec-table-grid"></div>
+
+        <div class="doc-links">
+          <div>
+            <strong data-i18n="doc_title">Official Reference Documentation &amp; Partner Resources</strong>
+            <div class="text-slate" style="font-size: 0.875rem;" data-i18n="doc_desc">
+              Verify original specs, brochures, and Harmony ADT BIM suite details directly.
+            </div>
+          </div>
+          <div style="display: flex; flex-wrap: wrap; gap: 0.75rem;">
+            <a href="https://rtrobotics.com/downloads/RTR-HERA-Spec-Sheet.pdf" target="_blank" rel="noopener" class="btn btn-outline-dark">HERA Spec Sheet (PDF)</a>
+            <a href="https://rtrobotics.com/downloads/hera-brochure.pdf" target="_blank" rel="noopener" class="btn btn-outline-dark">HERA Brochure (PDF)</a>
+            <a href="https://www.harmony-at.com/vi/products" target="_blank" rel="noopener" class="btn btn-navy">Harmony ADT Nova Suite</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Contact & Consultation -->
+    <section id="contact" class="section-pad bg-navy">
+      <div class="container-site contact-grid">
+        <div>
+          <span class="eyebrow eyebrow--gold" data-i18n="contact_eyebrow">VFFC CLIENT RELATIONS · HERA &amp; ROAD SURVEY</span>
+          <h2 class="h2 h2--light" data-i18n="contact_title">Deploy HERA &amp; NovaTDN Workflow on Your Next Corridor.</h2>
+          <p class="text-mist" style="margin-top: 1rem;" data-i18n="contact_desc">
+            Speak with VFFC's engineering and consulting desk for HERA procurement, sensor integration, pilot training, or turnkey road condition survey services.
+          </p>
+
+          <div class="contact-channels">
+            <a href="tel:+84938946229" class="channel-tile">
+              <div class="channel-tile__label">HOTLINE / PHONE</div>
+              <div class="channel-tile__val">(+84) 938 946 229</div>
+            </a>
+            <a href="mailto:info@vffc.vn" class="channel-tile">
+              <div class="channel-tile__label">EMAIL</div>
+              <div class="channel-tile__val">info@vffc.vn</div>
+            </a>
+            <a href="https://zalo.me/0938946229" target="_blank" rel="noopener" class="channel-tile">
+              <div class="channel-tile__label">ZALO</div>
+              <div class="channel-tile__val">0938 946 229</div>
+            </a>
+            <a href="https://wa.me/84938946229" target="_blank" rel="noopener" class="channel-tile">
+              <div class="channel-tile__label">WHATSAPP</div>
+              <div class="channel-tile__val">+84 938 946 229</div>
+            </a>
+          </div>
+
+          <div class="channel-tile" style="margin-top: 0.75rem;">
+            <div class="channel-tile__label">HEAD OFFICE · VIETNAM</div>
+            <div class="channel-tile__val">Geleximco D Urban Area, Duong Noi Ward, Hanoi, Vietnam</div>
+            <div class="text-mist" style="font-size: 0.85rem; margin-top: 0.25rem;">Mon–Fri, 8:30–17:30 (GMT+7) · Main corporate site: <a href="https://www.vffc.vn/" target="_blank" rel="noopener" class="text-gold">https://www.vffc.vn/</a></div>
+          </div>
+        </div>
+
+        <div class="contact-form-card">
+          <div class="form-header">
+            <img src="assets/images/vffc/logo-mark.png" alt="VFFC Emblem">
+            <div>
+              <h3 class="h3" data-i18n="form_title">Request Quote, Demo or Road Survey</h3>
+              <div class="text-slate" style="font-size: 0.875rem;" data-i18n="form_sub">Direct response within 1 business day (GMT+7)</div>
+            </div>
+          </div>
+
+          <form id="inquiryForm" class="form-grid">
+            <div class="form-grid form-grid--2">
+              <div class="field">
+                <label for="fName" data-i18n="lbl_name">Full Name *</label>
+                <input id="fName" name="name" type="text" class="input" autocomplete="name" required placeholder="Nguyen Van A">
+              </div>
+              <div class="field">
+                <label for="fOrg" data-i18n="lbl_org">Organization / Company</label>
+                <input id="fOrg" name="organization" type="text" class="input" autocomplete="organization" placeholder="Transport Design / PMU / Contractor">
+              </div>
+            </div>
+
+            <div class="form-grid form-grid--2">
+              <div class="field">
+                <label for="fEmail" data-i18n="lbl_email">Email *</label>
+                <input id="fEmail" name="email" type="email" class="input" autocomplete="email" required placeholder="name@company.vn">
+              </div>
+              <div class="field">
+                <label for="fPhone" data-i18n="lbl_phone">Phone / Zalo</label>
+                <input id="fPhone" name="phone" type="tel" class="input" autocomplete="tel" placeholder="+84 9xx xxx xxx">
+              </div>
+            </div>
+
+            <div class="field">
+              <label for="fInterest" data-i18n="lbl_interest">Primary Interest</label>
+              <select id="fInterest" name="interest" class="input">
+                <option value="HERA Drone Purchase (Reseller Quote)" data-i18n="opt_reseller">HERA Drone Purchase (Reseller Quote)</option>
+                <option value="Road Condition Survey → NovaTDN BIM Service" data-i18n="opt_road_survey" selected>Road Condition Survey → NovaTDN BIM Service</option>
+                <option value="Live Flight Demonstration (Vietnam)" data-i18n="opt_demo">Live Flight Demonstration (Vietnam)</option>
+                <option value="Custom Sensor / LiDAR Integration" data-i18n="opt_payload">Custom Sensor / LiDAR Integration</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="fNotes" data-i18n="lbl_notes">Project Scope / Corridor Length / Notes</label>
+              <textarea id="fNotes" name="notes" rows="3" class="input" placeholder="e.g., 15 km provincial road upgrade, LiDAR + 150MP ortho output for NovaTDN / Civil 3D..."></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-navy" data-i18n="btn_submit">Send Inquiry to VFFC</button>
+            <div id="formStatus" class="form-status" role="status"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container-site footer-grid">
+      <div>
+        <strong style="color: var(--paper);" data-i18n="footer_company">VFFC — Vietnam France Financial &amp; Construction Consulting Co., Ltd.</strong>
+        <div style="margin-top: 0.25rem;" data-i18n="footer_sub">drone.vffc.vn · Authorized Reseller of RTRobotics HERA &amp; Road Survey BIM Partner</div>
+      </div>
+      <div class="footer-links">
+        <a href="https://www.vffc.vn/" target="_blank" rel="noopener">vffc.vn</a>
+        <a href="https://rtrobotics.com/products/hera" target="_blank" rel="noopener">RTRobotics HERA</a>
+        <a href="https://www.harmony-at.com/vi/products" target="_blank" rel="noopener">Harmony ADT NovaTDN</a>
+        <a href="mailto:info@vffc.vn" class="text-gold">info@vffc.vn</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Media Lightbox Modal -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+    <div class="lightbox__dialog">
+      <div class="lightbox__header">
+        <span id="lightboxTitle" class="lightbox__title">Media Preview</span>
+        <button type="button" id="lightboxClose" class="lightbox__close">Close [ESC]</button>
+      </div>
+      <div id="lightboxStage" class="lightbox__stage"></div>
+      <div class="lightbox__footer">
+        <span id="lightboxDesc"></span>
+        <div class="lightbox__nav">
+          <button type="button" id="lightboxPrev" class="video-ctrl-btn">← Prev</button>
+          <button type="button" id="lightboxNext" class="video-ctrl-btn">Next →</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
